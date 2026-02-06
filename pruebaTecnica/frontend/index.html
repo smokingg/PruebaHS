@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reportes de Ventas</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Reportes de Ventas</h1>
+
+    <section class="card">
+      <h2>Cliente con mayor monto acumulado</h2>
+      <div id="top-client">Cargando...</div>
+    </section>
+
+    <section class="card">
+      <h2>Ventas por región</h2>
+      <table id="regions-table">
+        <thead>
+          <tr>
+            <th>Región</th>
+            <th>Total</th>
+            <th>Cantidad</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <canvas id="regionsChart" height="200"></canvas>
+    </section>
+
+    <section class="card">
+      <h2>Filtrar ventas por fechas</h2>
+      <div class="filters">
+        <label>Desde: <input type="date" id="fechaInicio" value="2025-01-01"></label>
+        <label>Hasta: <input type="date" id="fechaFin" value="2025-02-28"></label>
+        <button onclick="filtrarVentas()">Filtrar</button>
+      </div>
+      <table id="ventas-filtradas">
+        <thead>
+          <tr>
+            <th>Cliente</th>
+            <th>Monto</th>
+            <th>Fecha</th>
+            <th>Región</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

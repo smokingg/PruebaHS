@@ -1,0 +1,10 @@
+com\sales\api\model\Venta.class
+com\sales\api\dto\ClienteTopDTO.class
+com\sales\api\dto\VentasPorRegionDTO.class
+com\sales\api\service\VentasService.class
+com\sales\api\config\CorsConfig.class
+com\sales\api\SalesApiApplication.class
+com\sales\api\dto\ErrorResponse.class
+com\sales\api\exception\GlobalExceptionHandler.class
+com\sales\api\controller\VentasController.class
+com\sales\api\exception\BusinessException.class
